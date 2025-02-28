@@ -642,6 +642,8 @@ from flask import Flask, request, redirect, url_for, flash, render_template
 
 
 
+import utils.transport
+import utils.session
 @app.route('/add_local_area', methods=['GET', 'POST'])
 def add_local_area():
     if request.method == 'POST':
